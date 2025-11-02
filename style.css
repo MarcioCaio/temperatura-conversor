@@ -1,0 +1,101 @@
+/* Reset e base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #2b2b2b; /* fundo escuro */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container principal */
+.container {
+    background: #3c3c3c; /* cinza escuro */
+    padding: 2rem 2.5rem;
+    border-radius: 15px; /* bordas arredondadas suaves */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* sombra reduzida */
+    width: 380px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4); /* efeito leve no hover */
+}
+
+/* Título */
+.container h1 {
+    color: #e0e0e0;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+/* Blocos */
+.block {
+    margin-bottom: 1.2rem;
+    padding: 8px;
+    background-color: #4a4a4a; /* bloco mais escuro */
+    border-radius: 12px; /* bordas levemente arredondadas */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+    color: #dcdcdc;
+}
+
+.label-celsius { color: #ff9e00; font-weight: 600; }
+.label-fahrenheit { color: #00bfff; font-weight: 600; }
+.label-kelvin { color: #adff2f; font-weight: 600; }
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 2px solid #666;
+    font-size: 1rem;
+    background-color: #555;
+    color: #f0f0f0;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    transform: scale(1.01);
+    box-shadow: 0 0 3px rgba(255, 255, 255, 0.2); 
+    background-color: #666;
+    color: #fff;
+}
+
+/* Selects */
+select {
+    width: 55%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 2px solid #666;
+    font-size: 1rem;
+    background-color: #555;
+    color: #f0f0f0;
+    margin-top: 0.3rem;
+    transition: all 0.2s ease;
+}
+
+select:hover, select:focus {
+    border-color: #aaa;
+    box-shadow: 0 0 3px rgba(255, 255, 255, 0.2);
+    background-color: #666;
+}
